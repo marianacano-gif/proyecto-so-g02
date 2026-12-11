@@ -96,10 +96,11 @@ Pendiente.
 ---
 
 ## 5. Script gráfico
+**Archivo del script:** [script-grafico.sh](scripts/script-grafico.sh)
 
 ### Descripción del script
 
-Pendiente.
+
 
 ### Código del script
 
@@ -121,9 +122,10 @@ Pendiente.
 
 ## 6. Script de consola
 
-### Descripción del script
+**Archivo del script:** [script-consola.sh](scripts/script-consola.sh)
 
-Pendiente.
+### Descripción del script
+Rl script permite realizar una copia de seguridad de los archivos del directorio /srv/proyecto en una carpeta de destino indicada por el usuario. Antes de realizar la copia, verifica que ambas carpetas existan y utiliza el comando  rsync para copiar los archivos. Finalmente, muestra un mensaje indicando si el proceso fue exitoso  o si ocurrió algún error.
 
 ### Código del script
 
