@@ -100,7 +100,7 @@ Pendiente.
 
 ### Descripción del script
 
-
+El script organiza automáticamente los archivos de la carpeta archivos_proyecto según su extensión. Para esto, crea diferentes carpetas y mueve los archivos según su tipo. Los archivos que no tienen extensión se guardan en una carpeta llamada sin_extension. Al finalizar, muestra un mensaje indicando que el proceso ha terminado.
 
 ### Código del script
 
@@ -125,7 +125,7 @@ Pendiente.
 **Archivo del script:** [script-consola.sh](scripts/script-consola.sh)
 
 ### Descripción del script
-Rl script permite realizar una copia de seguridad de los archivos del directorio /srv/proyecto en una carpeta de destino indicada por el usuario. Antes de realizar la copia, verifica que ambas carpetas existan y utiliza el comando  rsync para copiar los archivos. Finalmente, muestra un mensaje indicando si el proceso fue exitoso  o si ocurrió algún error.
+El script permite realizar una copia de seguridad de los archivos del directorio /srv/proyecto en una carpeta de destino indicada por el usuario. Antes de realizar la copia, verifica que ambas carpetas existan y utiliza el comando  rsync para copiar los archivos. Finalmente, muestra un mensaje indicando si el proceso fue exitoso  o si ocurrió algún error.
 
 ### Código del script
 
