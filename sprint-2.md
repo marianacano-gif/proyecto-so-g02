@@ -1,3 +1,4 @@
+
 ---
 layout: default
 ---
@@ -12,15 +13,199 @@ layout: default
 
 ## Estado del sprint
 
-Pendiente de desarrollo.
+En desarrollo.
 
-En esta página se agregarán los procedimientos, comandos, evidencias y resultados correspondientes al Sprint 2.
+## 1. Usuarios y grupo
 
-## Video del Sprint 2
+### Procedimiento
 
 Pendiente.
 
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 2. Sudo y permisos
+
+### Procedimiento
+
+Pendiente.
+
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 3. Firewall
+
+### Procedimiento
+
+Pendiente.
+
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 4. Llave SSH y actualización
+
+### Procedimiento
+
+Pendiente.
+
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 5. Script gráfico
+
+### Descripción del script
+
+Pendiente.
+
+### Código del script
+
+Pendiente.
+
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 6. Script de consola
+
+### Descripción del script
+
+Pendiente.
+
+### Código del script
+
+Pendiente.
+
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 7. Procesos
+
+### Procedimiento
+
+Pendiente.
+
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 8. Docker Engine
+
+### Procedimiento
+
+Pendiente.
+
+### Comandos utilizados
+
+Pendiente.
+
+### Evidencias
+
+Pendiente.
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## Código del Sprint 2
+
+Pendiente de registrar el código publicado por el docente en el archivo `codigo_sprint2.txt` de ambas máquinas virtuales.
+
+## Video del Sprint 2
+
+Pendiente de grabar y publicar en YouTube.
+
+Duración máxima: 4 minutos.
+
 ## Participación de los integrantes
+
+| Integrante | Actividades realizadas | Commits |
+|---|---|---|
+| Mariana Buitrago Cano | Organización de la página del Sprint 2 | Pendiente de registrar |
+| Jean Carlos Quintero Urriago | Pendiente | Pendiente |
+| Thevinson Velásquez | Pendiente | Pendiente |
+
+## Errores y soluciones
+
+Pendiente.
+
+## Fuentes consultadas
 
 Pendiente.
 
