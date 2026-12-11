@@ -274,7 +274,7 @@ Duración máxima: 4 minutos.
 
 | Integrante | Actividades realizadas | Commits |
 |---|---|---|
-| Mariana Buitrago Cano | Organización de la página del Sprint 2 | Pendiente de registrar |
+| Mariana Buitrago Cano | Organización de la página del Sprint 2, creación de los dos scripts y documentación en el sitio web. | Realizados |
 | Jean Carlos Quintero Urriago | Pendiente | Pendiente |
 | Thevinson Velásquez | Pendiente | Pendiente |
 
