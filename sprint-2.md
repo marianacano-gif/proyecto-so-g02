@@ -154,8 +154,7 @@ Pendiente.
 
 ### Explicación de los resultados
 
-Pendiente.
-
+El script revisa los archivos que se encuentran en la carpeta archivos_proyecto y los organiza automáticamente en subcarpetas según su extensión. Si un archivo no tiene extensión, lo guarda en la carpeta sin_extension. El comando mkdir -p permite crear las carpetas necesarias y mv -n mueve los archivos sin sobrescribir los que ya existen. Al finalizar, muestra un mensaje de confirmación y la fecha de ejecución.
 ---
 
 ## 6. Script de consola
@@ -216,7 +215,7 @@ Pendiente.
 
 ### Explicación de los resultados
 
-Pendiente.
+El script permite realizar copias de seguridad de los archivos ubicados en /srv/proyecto hacia una carpeta de destino indicada por el usuario. Primero verifica que se haya proporcionado un argumento y que las carpetas de origen y destino existan. Después utiliza rsync -a para copiar los archivos conservando sus atributos. Si la copia se realiza correctamente, muestra un mensaje de confirmación y la fecha. En caso de error, informa la situación y termina con un código de salida diferente de cero.
 
 ---
 
