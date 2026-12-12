@@ -1,4 +1,3 @@
-
 ---
 layout: default
 ---
@@ -16,6 +15,7 @@ layout: default
 En desarrollo.
 
 ## 1. Usuarios y grupo
+### Procedimiento
 
 En rockyLinux ponemos los comando sudo useradd, sudo passwd y usermod -aG wheel
 Creamos el usuario jean y seguido no salimos del root con el comando exit
