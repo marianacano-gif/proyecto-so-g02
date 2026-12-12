@@ -275,8 +275,7 @@ Duración máxima: 4 minutos.
 |---|---|---|
 | Mariana Buitrago Cano | Organización de la página del Sprint 2, creación de los dos scripts y documentación en el sitio web. | Realizados |
 | Jean Carlos Quintero Urriago | Pendiente | Pendiente |
-| Thevinson Velásquez | Pendiente | Pendiente |
-
+| Thevinsson Velasquez | Documentación de las explicaciones de los scripts gráfico y de consola, actualización del archivo sprint-2.md y edición del contenido en GitHub. | En desarrollo |
 ## Errores y soluciones
 
 Pendiente.
