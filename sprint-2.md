@@ -36,32 +36,51 @@ Pendiente.
 ---
 
 ## 2. Sudo y permisos
+ la configuración de una conexión entre dos máquinas virtuales con distribuciones Linux, con el objetivo de permitir el acceso de una a la otra sin necesidad de introducir una contraseña cada vez que se establece la conexión. Para ello, se generó una clave SSH en la primera máquina y posteriormente se configuró el acceso a la segunda máquina virtual utilizando dicha clave. De esta manera, se consiguió establecer una conexión segura y más sencilla entre ambos sistemas.
 
-### Procedimiento
+### Comandos utilizados<
+ssh-keygen -t ed25519 
 
-Pendiente.
+ssh-copy-id ivan@10.205.21.244
 
-### Comandos utilizados
+ssh ivan@10.205.21.244 
 
-Pendiente.
+curl -I http://10.205.21.244
 
 ### Evidencias
 
-Pendiente.
+Primero, en la configuración de la maquina virtual, en el apartado de red hay que configurar el tipo de red, que por defecto esta en NAT a "adaptador puente" en ambas distribuciones
+
+<img width="1365" height="713" alt="image" src="https://github.com/user-attachments/assets/2a2fc723-424f-43d0-8e26-a7829b069bf2" />
+
+En la terminal de linuxMint ejecutamos el comando ssh -keygen
+
+<img width="944" height="422" alt="image" src="https://github.com/user-attachments/assets/6a8d6392-a34e-4bb4-8453-5c05cfcf15f7" />
+
+deespues, en rockylinux ejecutamos el comando hostname - i 
+
+<img width="634" height="218" alt="image" src="https://github.com/user-attachments/assets/a3440218-a5a5-45ad-ab36-535cbb3daf86" />
+
+Ahora ejecutamos el comando: ssh-copy-id ivan@10.205.21.244
+
+<img width="895" height="590" alt="image" src="https://github.com/user-attachments/assets/98437c22-02e5-4d8d-b9e5-c24de9d2ad76" />
+
+y la key ahora esta copiada en rocky linux y si ejecutamos el comando ssh ivan@10.205.21.244    
+
+<img width="654" height="51" alt="image" src="https://github.com/user-attachments/assets/1a2ee9a6-f91c-445e-ba8f-5d9184eccc23" />
+
+ahí ya estamos dentro de nuestra distribución de rockyLinux
 
 ### Explicación de los resultados
 
-Pendiente.
-
----
+De esta manera, se consiguió establecer una conexión segura y más sencilla entre ambos sistemas, poniendo en práctica los conocimientos adquiridos durante el curso sobre el uso de Linux y la conexión remota entre equipos.
 
 ## 3. Firewall
+ahora aremos las pruebas del curl del firewall con el comando curl -I http://10.205.21.244
 
-### Procedimiento
 
 Pendiente.
-
-### Comandos utilizados
+curl -I http://10.205.21.244
 
 Pendiente.
 
