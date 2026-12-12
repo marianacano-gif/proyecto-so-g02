@@ -43,9 +43,10 @@ su jean
 ### Explicación de los resultados
 
 Se realizó la configuración inicial del entorno en Rocky Linux: se escalaron privilegios a root para gestionar credenciales, asignar el usuario al grupo wheel habilitando el acceso mediante sudo y ajustar los permisos correspondientes en los directorios de trabajo. Asimismo, se actualizó el sistema completo mediante dnf upgrade y se habilitó de forma permanente el puerto 8080/tcp en la zona pública de firewalld, verificando su disponibilidad y respuesta HTTP.
+
 ---
 
-## 2. Sudo y permisos
+### 2. Sudo y permisos
 
 
 ### Comandos utilizados<
@@ -57,6 +58,7 @@ Se realizó la configuración inicial del entorno en Rocky Linux: se escalaron p
 ### Explicación de los resultados
 
 ## 3. Firewall
+### Procedimiento
 instalamos la herramienta httpd con el comando: sudo dnf install -y httpd y 
 activamos el receptor en rocky linux con el comando: sudo systemctl enable --now httpd y
 ahora aremos las pruebas del curl del firewall con el comando curl -I http://10.205.21.244
