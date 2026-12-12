@@ -46,16 +46,25 @@ Se realizó la configuración inicial del entorno en Rocky Linux: se escalaron p
 
 ---
 
-### 2. Sudo y permisos
+## 2. Sudo y permisos
 
+### Procedimiento
 
-### Comandos utilizados<
+Pendiente.
 
+### Comandos utilizados
+
+Pendiente.
 
 ### Evidencias
 
+Pendiente.
 
 ### Explicación de los resultados
+
+Pendiente.
+
+---
 
 ## 3. Firewall
 ### Procedimiento
