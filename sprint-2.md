@@ -36,9 +36,73 @@ Pendiente.
 ---
 
 ## 2. Sudo y permisos
- la configuración de una conexión entre dos máquinas virtuales con distribuciones Linux, con el objetivo de permitir el acceso de una a la otra sin necesidad de introducir una contraseña cada vez que se establece la conexión. Para ello, se generó una clave SSH en la primera máquina y posteriormente se configuró el acceso a la segunda máquina virtual utilizando dicha clave. De esta manera, se consiguió establecer una conexión segura y más sencilla entre ambos sistemas.
+
 
 ### Comandos utilizados<
+
+
+### Evidencias
+
+
+### Explicación de los resultados
+
+## 3. Firewall
+instalamos la herramienta httpd con el comando: sudo dnf install -y httpd y 
+activamos el receptor en rocky linux con el comando: sudo systemctl enable --now httpd y
+ahora aremos las pruebas del curl del firewall con el comando curl -I http://10.205.21.244
+ahora abrimos el puerto 80 en el firewall de Rocky con los comandos: sudo firewall-cmd --add-service=http --permanent
+sudo firewall-cmd --reload
+ y verificamos con: sudo firewall-cmd --list-services
+ Despues creamos el script, que el codigo se vera en evidencias. Esto se hizo en linuxMint, con el editor de texto xed
+ Posteriormente creamos el archivo .desktop. Tambien en xed.
+ ahora lo probamos y verificamos su funcionamiento
+ 
+
+ Ahora en linuxMint ejecutamos el comando curl -I http://10.205.21.244
+
+Pendiente.
+
+sudo dnf install -y httpd
+
+sudo systemctl enable --now httpd
+
+sudo firewall-cmd --add-service=http --permanent
+
+sudo firewall-cmd --reload
+
+sudo firewall-cmd --list-services
+
+curl -I http://10.205.21.244
+Pendiente.
+
+### Evidencias
+
+<img width="1335" height="335" alt="image" src="https://github.com/user-attachments/assets/5be2af12-f4f2-4d87-a80a-adb3c86cb6e1" />
+
+<img width="443" height="120" alt="image" src="https://github.com/user-attachments/assets/a1839de4-c2f8-44fa-9e6b-59f478a947c0" />
+
+<img width="989" height="561" alt="image" src="https://github.com/user-attachments/assets/445f61b2-23ab-4e6e-a91f-afb6411f5af3" />
+
+<img width="1160" height="380" alt="image" src="https://github.com/user-attachments/assets/009fe9a1-b3cf-4ee9-8a3b-39256373f608" />
+
+<img width="535" height="628" alt="image" src="https://github.com/user-attachments/assets/e41780da-bcd9-4fc5-8b6f-1eb907bdddb0" />
+
+<img width="649" height="439" alt="image" src="https://github.com/user-attachments/assets/7137b05d-3fa6-4872-86e7-7bf4059b8ab6" />
+
+
+### Explicación de los resultados
+
+Pendiente.
+
+---
+
+## 4. Llave SSH y actualización
+
+### Procedimiento
+la configuración de una conexión entre dos máquinas virtuales con distribuciones Linux, con el objetivo de permitir el acceso de una a la otra sin necesidad de introducir una contraseña cada vez que se establece la conexión. Para ello, se generó una clave SSH en la primera máquina y posteriormente se configuró el acceso a la segunda máquina virtual utilizando dicha clave. De esta manera, se consiguió establecer una conexión segura y más sencilla entre ambos sistemas.
+
+### Comandos utilizados
+
 ssh-keygen -t ed25519 
 
 ssh-copy-id ivan@10.205.21.244
@@ -46,6 +110,7 @@ ssh-copy-id ivan@10.205.21.244
 ssh ivan@10.205.21.244 
 
 curl -I http://10.205.21.244
+
 
 ### Evidencias
 
@@ -71,46 +136,12 @@ y la key ahora esta copiada en rocky linux y si ejecutamos el comando ssh ivan@1
 
 ahí ya estamos dentro de nuestra distribución de rockyLinux
 
+
 ### Explicación de los resultados
+
 
 De esta manera, se consiguió establecer una conexión segura y más sencilla entre ambos sistemas, poniendo en práctica los conocimientos adquiridos durante el curso sobre el uso de Linux y la conexión remota entre equipos.
 
-## 3. Firewall
-ahora aremos las pruebas del curl del firewall con el comando curl -I http://10.205.21.244
-
-
-Pendiente.
-curl -I http://10.205.21.244
-
-Pendiente.
-
-### Evidencias
-
-Pendiente.
-
-### Explicación de los resultados
-
-Pendiente.
-
----
-
-## 4. Llave SSH y actualización
-
-### Procedimiento
-
-Pendiente.
-
-### Comandos utilizados
-
-Pendiente.
-
-### Evidencias
-
-Pendiente.
-
-### Explicación de los resultados
-
-Pendiente.
 
 ---
 
