@@ -17,22 +17,32 @@ En desarrollo.
 
 ## 1. Usuarios y grupo
 
-### Procedimiento
+En rockyLinux ponemos los comando sudo useradd, sudo passwd y usermod -aG wheel
+Creamos el usuario jean y seguido no salimos del root con el comando exit
+e ingresamos al usuario con el comando su jean
 
 Pendiente.
 
 ### Comandos utilizados
 
-Pendiente.
+useradd jean
+passwd jean
+usermod -aG wheel jean
+exit
+su jean
 
 ### Evidencias
 
-Pendiente.
+<img width="673" height="602" alt="Captura de pantalla 2026-12-12 010706" src="https://github.com/user-attachments/assets/658dc4fa-0094-4a4c-b00d-5e836d90e1a7" />
+
+<img width="432" height="180" alt="image" src="https://github.com/user-attachments/assets/0076f362-8e48-4f6a-a9f4-6cc9fac7ae0c" />
+
+
+
 
 ### Explicación de los resultados
 
-Pendiente.
-
+Se realizó la configuración inicial del entorno en Rocky Linux: se escalaron privilegios a root para gestionar credenciales, asignar el usuario al grupo wheel habilitando el acceso mediante sudo y ajustar los permisos correspondientes en los directorios de trabajo. Asimismo, se actualizó el sistema completo mediante dnf upgrade y se habilitó de forma permanente el puerto 8080/tcp en la zona pública de firewalld, verificando su disponibilidad y respuesta HTTP.
 ---
 
 ## 2. Sudo y permisos
