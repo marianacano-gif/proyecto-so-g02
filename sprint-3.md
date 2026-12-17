@@ -117,5 +117,65 @@ Las evidencias deberán mostrar los comandos ejecutados, sus resultados y la fec
 
 | Actividad | Evidencia
 
+## Resultados de las pruebas de Docker
+
+Las siguientes pruebas fueron realizadas en Docker Desktop sobre Windows.
+
+### 1. Construcción de la imagen
+
+Se construyó correctamente la imagen utilizando Debian 13 como sistema base.
+
+Imagen: `mari1031/proyecto-so-g02:1.0`
+
+### 2. Verificación del usuario
+
+Se comprobó que el contenedor se ejecuta con el usuario `estudiante`.
+
+- UID: 1000.
+- GID: 1000.
+- No pertenece a grupos administrativos.
+- No tiene sudo instalado.
+
+### 3. Herramientas instaladas
+
+Se verificó la instalación de:
+
+- Git 2.47.3.
+- Curl 8.14.1.
+- Nano 8.4.
+- GCC 14.2.0.
+
+### 4. Pruebas de ejecución del contenedor
+
+Se realizaron las siguientes pruebas:
+
+- `docker run`: ejecución del contenedor.
+- `docker ps`: consulta de contenedores activos.
+- `docker exec`: acceso al contenedor en ejecución.
+- `docker logs`: consulta de registros.
+- `docker inspect`: consulta de configuración y estado.
+- `docker stop`: detención del contenedor.
+- `docker rm`: eliminación del contenedor.
+
+Las pruebas se realizaron correctamente.
+
+### 5. Publicación en Docker Hub
+
+La imagen se publicó correctamente:
+
+`mari1031/proyecto-so-g02:1.0`
+
+Repositorio:
+https://hub.docker.com/r/mari1031/proyecto-so-g02
+
+### 6. Descarga de la imagen
+
+Se eliminó la imagen local mediante `docker rmi` y posteriormente se descargó nuevamente utilizando `docker pull`.
+
+La descarga terminó correctamente y se verificó la imagen con `docker images`.
+
+### 7. Pruebas pendientes
+
+Las pruebas de Kubernetes y Minikube se encuentran pendientes de ejecución en las máquinas virtuales asignadas al grupo.
 
 [Volver al inicio](index.html)
