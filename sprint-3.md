@@ -25,7 +25,7 @@ También se creó un usuario llamado `estudiante`, sin permisos de administrador
 
 **Estado: Completado y verificado.**
 
-Imagen construida: `mari1031/proyecto-so-g02:1.0`
+**Imagen construida:** `mari1031/proyecto-so-g02:1.0`
 
 Comando utilizado:
 
@@ -66,7 +66,7 @@ Se publicó correctamente la imagen personalizada en Docker Hub, utilizando el r
 
 **Etiqueta:** `1.0`
 
-Se ejecutaron los siguientes comandos:
+Comando utilizado para publicar la imagen:
 
 ```bash
 docker push mari1031/proyecto-so-g02:1.0
@@ -76,6 +76,11 @@ Posteriormente, se eliminó la imagen local para comprobar que podía recuperars
 
 ```bash
 docker rmi mari1031/proyecto-so-g02:1.0
+```
+
+Se descargó nuevamente la imagen con el siguiente comando:
+
+```bash
 docker pull mari1031/proyecto-so-g02:1.0
 ```
 
@@ -85,47 +90,4 @@ La descarga se realizó correctamente y se verificó nuevamente la presencia de 
 
 ## 5. Despliegue en Kubernetes
 
-Esta sección contempla la configuración del entorno Minikube y el despliegue de la imagen Docker en Kubernetes.
-
-Actividades pendientes de verificación:
-
-- Configuración e inicio de Minikube con los recursos asignados.
-- Creación del despliegue utilizando la imagen publicada en Docker Hub.
-- Configuración de dos réplicas.
-- Ejecución de comandos dentro de los pods mediante `kubectl exec`.
-- Escalamiento del despliegue.
-- Eliminación y verificación de un pod.
-
-**Estado: Pendiente de ejecución y verificación.**
-
-No se registran resultados ni evidencias de Kubernetes hasta que se realicen las pruebas correspondientes.
-
-## 6. Evidencias del Sprint
-
-Las evidencias correspondientes a la construcción, ejecución, administración y publicación de la imagen Docker se encuentran organizadas en la siguiente carpeta:
-
-[Ver evidencias del Sprint 3 - Docker](evidencias/sprint-3/docker/)
-
-La carpeta contiene las capturas de las pruebas realizadas:
-
-1. Construcción y consulta de la imagen Docker.
-2. Repositorio de Docker Hub.
-3. Ejecución del contenedor y herramientas instaladas.
-4. Verificación de permisos del usuario estudiante.
-5. Prueba de `docker exec`.
-6. Consulta de contenedores con `docker ps`.
-7. Consulta de registros con `docker logs`.
-8. Inspección del contenedor con `docker inspect`.
-9. Detención del contenedor con `docker stop`.
-10. Eliminación del contenedor con `docker rm`.
-11. Publicación de la imagen con `docker push`.
-12. Eliminación de la imagen local con `docker rmi`.
-13. Descarga de la imagen con `docker pull`.
-14. Construcción de la imagen con `docker build`.
-
-Las evidencias de Kubernetes se agregarán cuando se completen las pruebas correspondientes.
-
----
-
-[Volver al inicio](index.html)
-
+Esta sección contempla la configuración del entorno Minikube y el despl
