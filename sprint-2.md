@@ -80,19 +80,41 @@ Se realizó la configuración inicial del entorno en Rocky Linux: se escalaron p
 
 ### Procedimiento
 
-Pendiente.
+En Rocky Linux, primero se crea el grupo proyecto y los usuarios correspondientes para añadir a cada integrante (como jean) con usermod -aG proyecto, manteniendo a un usuario externo (teninson) fuera de él; luego se crea el directorio /srv/proyecto, se asigna al grupo con chown root:proyecto y se restringen los permisos con chmod 2770 para permitir lectura y escritura solo a los miembros mientras se bloquea el acceso externo, lo cual se demuestra accediendo con ambos usuarios y documentando los resultados mediante id, getent group proyecto y ls -ld /srv/proyecto. Para la gestión de privilegios administrativos, se incorpora a jean al grupo wheel (el grupo que en Rocky Linux otorga permisos para ejecutar comandos como root mediante sudo), se inicia sesión en cada cuenta para evidenciar un sudo whoami permitido con jean y otro denegado con teninson, y finalmente se valida la modificación de permisos y propiedad sobre un archivo de prueba usando chmod 600 y chown jean:proyecto.
 
 ### Comandos utilizados
 
-Pendiente.
+sudo usermod -aG wheel jean
+
+sudo passwd jean
+
+sudo passwd teninson (ply777)
+
+su jean
+ 
+sudo whoami
+
+su teninson
+
+sudo whoami
 
 ### Evidencias
 
-Pendiente.
+<img width="438" height="46" alt="Captura de pantalla 2026-12-17 170608" src="https://github.com/user-attachments/assets/22365636-467c-4a2e-a1cf-9255aa2a1fc4" />
+
+<img width="566" height="126" alt="image" src="https://github.com/user-attachments/assets/309b5e13-ad39-4d2c-8f40-9ba2a0bea273" />
+
+<img width="883" height="388" alt="image" src="https://github.com/user-attachments/assets/d4bfce17-bf22-4309-bebb-4731648a4b7a" />
+
+
+<img width="596" height="222" alt="image" src="https://github.com/user-attachments/assets/9d0dcd97-e592-4fe7-aec0-0bb5ac703d39" />
+
+
+
 
 ### Explicación de los resultados
 
-Pendiente.
+En Rocky Linux (y distribuciones basadas en Red Hat), el grupo wheel es el grupo administrativo del sistema. Los usuarios añadidos a este grupo tienen autorización en la configuración de sudoers para ejecutar comandos como root anteponiendo sudo, lo que permite administrar el sistema sin necesidad de compartir la contraseña de root.
 
 ---
 
