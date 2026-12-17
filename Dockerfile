@@ -20,4 +20,5 @@ WORKDIR /home/estudiante
 USER estudiante
 
 # Iniciar la terminal Bash
-CMD ["/bin/bash"]
+CMD ["sleep", "infinity"]
+
