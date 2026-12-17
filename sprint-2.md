@@ -26,16 +26,46 @@ Pendiente.
 ### Comandos utilizados
 
 useradd jean
+
 passwd jean
+
 usermod -aG wheel jean
+
 exit
+
 su jean
 
+sudo groupadd proyecto
+
+sudo useradd -m maria
+
+sudo useradd -m externo
+
+sudo usermod -aG proyecto jean
+
+sudo usermod -aG proyecto maria
+
+sudo su - jean -c "touch /srv/proyecto/prueba_jean.txt && ls -l /srv/proyecto/prueba_jean.txt"
+
+sudo su - usuario_externo -c "ls /srv/proyecto"
+
+
 ### Evidencias
+
+<img width="849" height="449" alt="image" src="https://github.com/user-attachments/assets/b38ffb44-8863-436c-b58c-6c96c09755ef" />
+
+<img width="593" height="86" alt="image" src="https://github.com/user-attachments/assets/cb822f2e-363b-4e5f-8d95-84c1d6a05fed" />
+
+<img width="963" height="378" alt="image" src="https://github.com/user-attachments/assets/55828bcf-4f7f-47ce-bff1-37fa61307c53" />
 
 <img width="673" height="602" alt="Captura de pantalla 2026-12-12 010706" src="https://github.com/user-attachments/assets/658dc4fa-0094-4a4c-b00d-5e836d90e1a7" />
 
 <img width="432" height="180" alt="image" src="https://github.com/user-attachments/assets/0076f362-8e48-4f6a-a9f4-6cc9fac7ae0c" />
+
+<img width="829" height="143" alt="image" src="https://github.com/user-attachments/assets/71393d9d-445a-4129-9f6c-5003ddac07e2" />
+
+![Uploading Captura de pantalla 2026-12-17 094002.png…]()
+
 
 
 
