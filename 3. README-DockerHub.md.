@@ -1,0 +1,43 @@
+
+# Proyecto SO - Grupo 02
+
+## Descripción
+
+Esta imagen fue creada como parte del proyecto final de la asignatura Sistemas Operativos de la Universidad del Valle.
+
+Se utiliza Debian 13 como sistema base e incluye herramientas necesarias para trabajar con comandos y desarrollo de software.
+
+## Imagen base
+
+- Debian 13 (Trixie).
+
+## Herramientas instaladas
+
+- Git: control de versiones.
+- Curl: transferencia de datos.
+- Nano: editor de texto.
+- Build-essential: herramientas de compilación.
+
+## Usuario
+
+Se creó un usuario llamado estudiante, que no tiene permisos de administrador.
+
+## Descargar la imagen
+
+```bash
+docker pull mari1031/proyecto-so-g02:1.0
+```
+
+## Ejecutar un contenedor
+
+```bash
+docker run -it --rm mari1031/proyecto-so-g02:1.0 bash
+```
+
+## Proyecto
+
+Asignatura: Sistemas Operativos 750001C.
+
+Universidad del Valle.
+
+Grupo 02.
