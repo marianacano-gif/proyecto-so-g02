@@ -120,18 +120,8 @@ En Rocky Linux (y distribuciones basadas en Red Hat), el grupo wheel es el grupo
 
 ## 3. Firewall
 ### Procedimiento
-instalamos la herramienta httpd con el comando: sudo dnf install -y httpd y 
-activamos el receptor en rocky linux con el comando: sudo systemctl enable --now httpd y
-ahora aremos las pruebas del curl del firewall con el comando curl -I http://10.205.21.244
-ahora abrimos el puerto 80 en el firewall de Rocky con los comandos: sudo firewall-cmd --add-service=http --permanent
-sudo firewall-cmd --reload
- y verificamos con: sudo firewall-cmd --list-services
- Despues creamos el script, que el codigo se vera en evidencias. Esto se hizo en linuxMint, con el editor de texto xed
- Posteriormente creamos el archivo .desktop. Tambien en xed.
- ahora lo probamos y verificamos su funcionamiento
- 
 
- Ahora en linuxMint ejecutamos el comando curl -I http://10.205.21.244
+En Rocky Linux se activó y habilitó el servicio del firewall con sudo systemctl enable --now firewalld, se aseguró el acceso remoto permitiendo el servicio SSH (--add-service=ssh), se eliminó la regla anterior del puerto 80 y se recargó la configuración. Posteriormente, se levantó un servidor web de prueba en el puerto 8080 mediante python3 -m http.server 8080 &, se obtuvo la dirección IP de la máquina virtual con hostname -I y se intentó establecer una conexión externa desde Windows antes de modificar el cortafuegos. Luego, se habilitó el tráfico TCP en dicho puerto con sudo firewall-cmd --permanent --add-port=8080/tcp, se recargó firewalld y se repitió la prueba de conexión desde el equipo anfitrión, organizando finalmente las evidencias del firewall por separado de las capturas de panel_rocky.sh y su lanzador.
 
 Pendiente.
 
@@ -150,22 +140,18 @@ Pendiente.
 
 ### Evidencias
 
-<img width="1335" height="335" alt="image" src="https://github.com/user-attachments/assets/5be2af12-f4f2-4d87-a80a-adb3c86cb6e1" />
+<img width="963" height="638" alt="image" src="https://github.com/user-attachments/assets/e1b9be45-3680-4920-af9f-c23e57d732fc" />
 
-<img width="443" height="120" alt="image" src="https://github.com/user-attachments/assets/a1839de4-c2f8-44fa-9e6b-59f478a947c0" />
+<img width="604" height="79" alt="image" src="https://github.com/user-attachments/assets/c7ee3b09-f61c-4deb-83c8-8452c2819b92" />
 
-<img width="989" height="561" alt="image" src="https://github.com/user-attachments/assets/445f61b2-23ab-4e6e-a91f-afb6411f5af3" />
+<img width="440" height="149" alt="image" src="https://github.com/user-attachments/assets/c0f76ded-5ca2-4f3d-8120-32128720b2a8" />
 
-<img width="1160" height="380" alt="image" src="https://github.com/user-attachments/assets/009fe9a1-b3cf-4ee9-8a3b-39256373f608" />
-
-<img width="535" height="628" alt="image" src="https://github.com/user-attachments/assets/e41780da-bcd9-4fc5-8b6f-1eb907bdddb0" />
-
-<img width="649" height="439" alt="image" src="https://github.com/user-attachments/assets/7137b05d-3fa6-4872-86e7-7bf4059b8ab6" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/d3881f46-d3f2-404d-ad95-c3c316147f6f" />
 
 
 ### Explicación de los resultados
 
-Pendiente.
+Las pruebas confirmaron el correcto funcionamiento de firewalld como barrera de seguridad del sistema: mientras el puerto 8080/tcp permaneció cerrado, el cortafuegos bloqueó el tráfico entrante y la conexión desde el exterior falló por tiempo agotado, aun cuando el servidor de Python ya se encontraba escuchando en el puerto. Una vez que se añadió la regla permanente para 8080/tcp y se recargó el servicio, el firewall permitió el paso de las peticiones y la conexión externa respondió exitosamente, evidenciando además que el acceso administrativo por SSH se mantuvo habilitado durante todo el proceso.
 
 ---
 
