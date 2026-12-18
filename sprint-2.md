@@ -168,6 +168,10 @@ ssh-copy-id ivan@10.205.21.244
 
 ssh ivan@10.205.21.244 
 
+sudo dnf upgrade -y
+
+sudo dnf check-update
+
 curl -I http://10.205.21.244
 
 
@@ -181,9 +185,18 @@ En la terminal de linuxMint ejecutamos el comando ssh -keygen
 
 <img width="944" height="422" alt="image" src="https://github.com/user-attachments/assets/6a8d6392-a34e-4bb4-8453-5c05cfcf15f7" />
 
+<img width="723" height="460" alt="image" src="https://github.com/user-attachments/assets/c0a20387-54dc-45fb-b0ed-eaa81b91a0f2" />
+
 deespues, en rockylinux ejecutamos el comando hostname - i 
 
 <img width="634" height="218" alt="image" src="https://github.com/user-attachments/assets/a3440218-a5a5-45ad-ab36-535cbb3daf86" />
+
+<img width="1248" height="269" alt="image" src="https://github.com/user-attachments/assets/fa85a9b0-ad37-4e69-9ad9-da914138ea9c" />
+
+<img width="1294" height="157" alt="image" src="https://github.com/user-attachments/assets/c3438543-e8d3-4c0e-92bc-fa7a4c606318" />
+
+<img width="1365" height="328" alt="image" src="https://github.com/user-attachments/assets/c98a6cfd-ef03-4f56-a0a6-ec5bb752fbb9" />
+
 
 Ahora ejecutamos el comando: ssh-copy-id ivan@10.205.21.244
 
@@ -255,11 +268,16 @@ read -r -p "Presione Enter para salir..."
 
 ### Comandos utilizados
 
-Pendiente.
+chmod +x ~/organizar.sh
 
 ### Evidencias
 
-Pendiente.
+<img width="1365" height="720" alt="image" src="https://github.com/user-attachments/assets/43f2a184-5c73-45d1-8799-e799a4223aa7" />
+
+<img width="557" height="87" alt="image" src="https://github.com/user-attachments/assets/fff36ab1-72bf-456a-8ca5-12b9109656ec" />
+
+<img width="1365" height="716" alt="image" src="https://github.com/user-attachments/assets/4acb0f8b-feaa-42d3-8f93-8c0ad9eb181a" />
+
 
 ### Explicación de los resultados
 
