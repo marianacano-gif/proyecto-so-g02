@@ -5,7 +5,7 @@
 **Fecha de entrega:** 18 de diciembre de 2026
 
 ## 1. Objetivo del Sprint
-
+ 
 El objetivo de este sprint es trabajar con Docker y Kubernetes mediante la creación de una imagen personalizada, la ejecución y administración de contenedores y el despliegue de la imagen en un entorno de Kubernetes.
 
 Para el desarrollo del sprint se utilizó Debian 13 como imagen base, de acuerdo con la distribución asignada al grupo.
