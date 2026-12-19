@@ -113,6 +113,27 @@ Las evidencias correspondientes a la construcción, ejecución, administración 
 
 La carpeta contiene las siguientes capturas de las pruebas realizadas:
 
+1. Construcción y consulta de la imagen Docker.
+2. Repositorio de Docker Hub.
+3. Ejecución del contenedor y herramientas instaladas.
+4. Verificación de permisos del usuario estudiante.
+5. Prueba de `docker exec`.
+6. Consulta de contenedores con `docker ps`.
+7. Consulta de registros con `docker logs`.
+8. Inspección del contenedor con `docker inspect`.
+9. Detención del contenedor con `docker stop`.
+10. Eliminación del contenedor con `docker rm`.
+11. Publicación de la imagen con `docker push`.
+12. Eliminación de la imagen local con `docker rmi`.
+13. Descarga de la imagen con `docker pull`.
+14. Construcción de la imagen con `docker build`.
+15. Inicio de Minikube y verificación con kubectl get nodes.
+16. Creación del despliegue con 2 réplicas.
+17. Verificación de pods con kubectl get pods.
+18. Ejecución de comandos dentro de los pods con kubectl exec.
+19. Escalamiento del despliegue a 3 réplicas y regreso a 2.
+20. Eliminación de un pod y verificación de su recreación automática.
+
 
 
 Las evidencias de Kubernetes ya fueron agregadas con el despliegue, escalamiento y recreación del pod.
