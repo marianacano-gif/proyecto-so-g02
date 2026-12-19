@@ -80,7 +80,7 @@ docker rmi mari1031/proyecto-so-g02:1.0
 
 Se descargó nuevamente la imagen con el siguiente comando:
 
-```bash
+```bash  
 docker pull mari1031/proyecto-so-g02:1.0
 ```
 
