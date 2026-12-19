@@ -90,20 +90,19 @@ La descarga se realizó correctamente y se verificó nuevamente la presencia de 
 
 ## 5. Despliegue en Kubernetes
 
-Esta sección contempla la configuración del entorno Minikube y el despliegue de la imagen Docker en Kubernetes.
+Se configuró e inició Minikube con driver Docker, con 2 CPUs y 2048 MB de memoria.
 
-Actividades pendientes de ejecución y verificación:
+Se creó el despliegue utilizando la imagen publicada en Docker Hub `mari1031/proyecto-so-g02:1.0`, con 2 réplicas.
 
-- Configuración e inicio de Minikube con los recursos asignados.
-- Creación del despliegue utilizando la imagen publicada en Docker Hub.
-- Configuración de dos réplicas.
-- Ejecución de comandos dentro de los pods mediante `kubectl exec`.
-- Escalamiento del despliegue.
-- Eliminación y verificación de un pod.
+Se verificó con `kubectl get pods` que ambos pods quedaron en estado Running.
 
-**Estado: Pendiente de ejecución y verificación.**
+Se ejecutaron comandos dentro de los pods mediante `kubectl exec`, verificando que el usuario es `estudiante` y que las herramientas Git, curl, nano y GCC funcionan correctamente.
 
-No se registran resultados ni evidencias de Kubernetes hasta que se realicen las pruebas correspondientes.
+Se realizó el escalamiento del despliegue a 3 réplicas con `kubectl scale` y luego se regresó a 2 réplicas, verificando los cambios con `kubectl get pods`.
+
+Se eliminó un pod con `kubectl delete pod` y se verificó que Kubernetes creó automáticamente un nuevo pod, manteniendo las 2 réplicas activas.
+
+**Estado: Completado y verificado.**
 
 ## 6. Evidencias del Sprint
 
