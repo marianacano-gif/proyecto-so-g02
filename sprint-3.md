@@ -134,6 +134,8 @@ La carpeta contiene las siguientes capturas de las pruebas realizadas:
 19. Escalamiento del despliegue a 3 réplicas y regreso a 2.
 20. Eliminación de un pod y verificación de su recreación automática.
 
+Las evidencias de Kubernetes ya fueron agregadas con el despliegue, escalamiento y recreación del pod.
+Muchas gracias por la atencion
 
 
 
