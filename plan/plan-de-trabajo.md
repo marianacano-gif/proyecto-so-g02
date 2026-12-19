@@ -12,7 +12,7 @@
 
 - Mariana Buitrago Cano 
 - Jean Carlos Quintero Urriago 
-- Thevinson Velásquez 
+- Thevinsson Velasquez 
 
 ## Distribución de responsabilidades
 
