@@ -446,19 +446,43 @@ Las pruebas confirmaron el control efectivo sobre el ciclo de vida y la priorida
 
 ### Procedimiento
 
-Pendiente.
+En Rocky Linux se instaló Docker Engine desde el repositorio oficial agregando dnf-plugins-core y el repositorio de Docker para instalar docker-ce, docker-ce-cli, containerd.io y sus complementos. Posteriormente, se habilitó el servicio con systemctl enable --now docker y, tras detectar un conflicto con el backend de red en firewalld (INVALID_IPV: 'ipv4'), se instaló iptables-nft, se configuró FirewallBackend=nftables en /etc/firewalld/firewalld.conf y se reiniciaron containerd, firewalld y docker para levantar el motor correctamente. Luego se añadió el usuario al grupo docker con usermod -aG docker $USER, se cerró e inició sesión nuevamente para aplicar el cambio de grupo y se ejecutaron sin sudo los comandos docker version, docker ps, docker run hello-world, docker info y df -h /var/lib/docker.
 
 ### Comandos utilizados
+sudo dnf -y install dnf-plugins-core
+sudo dnf config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+sudo dnf install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
-Pendiente.
+sudo systemctl enable --now docker
+sudo usermod -aG docker $USER
+
+docker version
+docker ps
+docker run hello-world
+docker info
+df -h /var/lib/docker
+
 
 ### Evidencias
 
-Pendiente.
+<img width="1182" height="289" alt="Captura de pantalla 2026-12-18 202701" src="https://github.com/user-attachments/assets/321bb475-5c74-438f-9b02-ad7e02524494" />
+
+<img width="1283" height="726" alt="Captura de pantalla 2026-12-18 203952" src="https://github.com/user-attachments/assets/f3c8c0c3-a5f9-459c-8498-4208055eed14" />
+
+<img width="562" height="238" alt="Captura de pantalla 2026-12-18 204055" src="https://github.com/user-attachments/assets/a246ef80-34d9-4fb1-8022-3bbf4ec3c716" />
+
+<img width="760" height="467" alt="Captura de pantalla 2026-12-18 204207" src="https://github.com/user-attachments/assets/4b5bedc5-46d4-4ebc-b200-659e09590d37" />
+
+<img width="728" height="642" alt="Captura de pantalla 2026-12-18 204259" src="https://github.com/user-attachments/assets/7d1468fb-f868-42d9-8298-a0971476df84" />
+
+<img width="719" height="709" alt="Captura de pantalla 2026-12-18 204340" src="https://github.com/user-attachments/assets/3f780636-7b20-40c5-964d-9a8ea15fc9de" />
+
+<img width="554" height="172" alt="Captura de pantalla 2026-12-18 204540" src="https://github.com/user-attachments/assets/a6aaf735-ebe8-49b0-a43f-0b308075443e" />
+
 
 ### Explicación de los resultados
 
-Pendiente.
+Las pruebas confirmaron que Docker Engine quedó operativo (active (running)) y que el usuario pudo administrar contenedores sin utilizar sudo, evidenciado por la respuesta limpia de docker ps y la descarga y ejecución exitosa de la imagen de prueba hello-world. Asimismo, docker version, docker info y df -h /var/lib/docker mostraron la versión del cliente y del servidor, la configuración del entorno y el espacio en disco disponible para el almacenamiento de contenedores. Por último, se comprobó que pertenecer al grupo docker implica privilegios equivalentes a los de un administrador (root), ya que el demonio se ejecuta como root y cualquier miembro del grupo puede montar el sistema de archivos del anfitrión dentro de un contenedor y modificar o eliminar cualquier recurso sin necesidad de contraseña administrativa.
 
 ---
 
