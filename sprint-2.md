@@ -377,19 +377,68 @@ El script permite realizar copias de seguridad de los archivos ubicados en /srv/
 
 ### Procedimiento
 
-Pendiente.
+En Rocky Linux se emplearon las herramientas ps, top y pstree para listar los procesos activos, monitorear el consumo de recursos y visualizar su jerarquía. Posteriormente, se ejecutaron procesos de prueba en segundo plano (sleep 300 &) para localizarlos por nombre con pgrep, finalizarlos mediante kill y pkill, y modificar su prioridad de ejecución iniciándolos con nice -n 10 y ajustándolos en vivo con renice -n 15. Finalmente, para demostrar los cuatro estados del sistema consultando directamente el archivo /proc/<PID>/status, se utilizó un proceso continuo en segundo plano (yes > /dev/null &) para el estado R, el comando sleep para el estado S, la señal kill -STOP para el estado T y el script zombi.py para generar un proceso hijo en estado Z.
 
 ### Comandos utilizados
 
-Pendiente.
+ps aux | head -n 15
+pstree -p | head -n 20
+top -n 1 -b | head -n 15
+
+sleep 300 &
+pgrep -a sleep
+kill $(pgrep -n sleep)
+
+sleep 300 &
+pgrep -a sleep
+pkill sleep
+pgrep -a sleep
+
+nice -n 10 sleep 300 &
+pgrep -a sleep
+ps -o pid,ni,cmd -p $(pgrep -n sleep)
+renice -n 15 -p $(pgrep -n sleep)
+ps -o pid,ni,cmd -p $(pgrep -n sleep)
+pkill sleep
+
+ps -eo pid,stat,comm | grep " R"
+grep -E "Name|State" /proc/PID/status
+
+sleep 300 &
+PID_S=$!
+grep -E "Name|State" /proc/$PID_S/status
+
+kill -STOP $PID_S
+grep -E "Name|State" /proc/$PID_S/status
+
 
 ### Evidencias
 
-Pendiente.
+<img width="1242" height="236" alt="Captura de pantalla 2026-12-17 230207" src="https://github.com/user-attachments/assets/72131588-4c6d-4483-8b5e-4a6c5cd81fa8" />
+
+<img width="743" height="564" alt="Captura de pantalla 2026-12-17 230125" src="https://github.com/user-attachments/assets/06e22335-2086-4461-ab0b-f9e8d633bca2" />
+
+<img width="435" height="245" alt="Captura de pantalla 2026-12-17 230433" src="https://github.com/user-attachments/assets/379bc140-99c4-46f5-b539-72cec11295b8" />
+
+
+<img width="495" height="262" alt="Captura de pantalla 2026-12-17 230633" src="https://github.com/user-attachments/assets/e630013b-ec10-4677-8057-42741f6778fc" />
+
+<img width="537" height="314" alt="Captura de pantalla 2026-12-17 230951" src="https://github.com/user-attachments/assets/e9aa7e29-9d13-4262-a63a-999a63f3d704" />
+
+<img width="382" height="297" alt="Captura de pantalla 2026-12-17 231723" src="https://github.com/user-attachments/assets/ca212201-0301-45c4-83e2-9c5ec50d7d0f" />
+
+<img width="567" height="178" alt="Captura de pantalla 2026-12-17 231919" src="https://github.com/user-attachments/assets/a2299501-10c7-4edc-92e5-b30c8bb3cfba" />
+
+<img width="568" height="169" alt="Captura de pantalla 2026-12-17 232035" src="https://github.com/user-attachments/assets/35c20a10-627a-41d1-825e-b0ad45de7335" />
+
+
+<img width="533" height="208" alt="Captura de pantalla 2026-12-17 232532" src="https://github.com/user-attachments/assets/af1d9f61-c4c7-4d62-a27a-ecb333862624" />
+
+<img width="567" height="206" alt="Captura de pantalla 2026-12-17 233202" src="https://github.com/user-attachments/assets/402ab6d5-ab06-4439-990c-a42e12dbd1a4" />
 
 ### Explicación de los resultados
 
-Pendiente.
+Las pruebas confirmaron el control efectivo sobre el ciclo de vida y la prioridad de los procesos: kill y pkill cerraron correctamente las instancias localizadas por pgrep, mientras que nice y renice reflejaron el cambio de prioridad en la columna NI (de 10 a 15). Asimismo, las consultas en ps y /proc/<PID>/status validaron de forma exacta los cuatro estados solicitados: R (running) para el proceso en ejecución activa, S (sleeping) para el proceso en espera, T (stopped) tras recibir la señal de detención y Z (zombie) para el proceso hijo de zombi.py que terminó su ejecución mientras su padre permanecía a la espera sin recoger su estado.
 
 ---
 
