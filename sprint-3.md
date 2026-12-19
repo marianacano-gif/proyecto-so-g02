@@ -134,7 +134,7 @@ La carpeta contiene las siguientes capturas de las pruebas realizadas:
 20. Eliminación de un pod y verificación de su recreación automática.
 
 Las evidencias de Kubernetes ya fueron agregadas con el despliegue, escalamiento y recreación del pod.
-
+Muchas gracias por la atencion
 ---
 
 [Volver al inicio](index.html)
