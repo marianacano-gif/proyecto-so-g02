@@ -288,6 +288,7 @@ El script revisa los archivos que se encuentran en la carpeta archivos_proyecto 
 
 **Archivo del script:** [script-consola.sh](scripts/script-consola.sh)
 
+
 ### Descripción del script
 El script permite realizar una copia de seguridad de los archivos del directorio /srv/proyecto en una carpeta de destino indicada por el usuario. Antes de realizar la copia, verifica que ambas carpetas existan y utiliza el comando  rsync para copiar los archivos. Finalmente, muestra un mensaje indicando si el proceso fue exitoso  o si ocurrió algún error.
 
@@ -334,11 +335,37 @@ fi
 
 ### Comandos utilizados
 
-Pendiente.
+sudo dnf install -y rsync
+
+chmod +x ~/backup_proyecto.
+
+echo "archivo 1" | sudo tee /srv/proyecto/doc1.txt
+echo "archivo 2" | sudo tee /srv/proyecto/doc2.txt
+mkdir -p ~/respaldo_proyecto
+ls -l /srv/proyecto
+
+sudo ~/backup_proyecto.sh ~/respaldo_proyecto
+echo $?
+ls -l ~/respaldo_proyecto
+
+~/backup_proyecto.sh /tmp/no_existe
+echo $?
+
 
 ### Evidencias
 
-Pendiente.
+<img width="1365" height="616" alt="image" src="https://github.com/user-attachments/assets/f12a2378-a584-4928-b20c-29ae09c5f5c7" />
+
+<img width="1365" height="722" alt="image" src="https://github.com/user-attachments/assets/31bbf623-17d1-47e6-b232-ed32b085957c" />
+
+<img width="630" height="135" alt="image" src="https://github.com/user-attachments/assets/b0a5ecb7-c712-4ed5-b99a-be4f6b8fb573" />
+
+<img width="688" height="333" alt="image" src="https://github.com/user-attachments/assets/3e3acf2b-8634-48ef-8c91-d1a617f466c8" />
+
+<img width="879" height="507" alt="image" src="https://github.com/user-attachments/assets/10679eb2-f538-4ab7-a088-ac967810d27b" />
+
+<img width="509" height="236" alt="Captura de pantalla 2026-12-18 093807" src="https://github.com/user-attachments/assets/01b95323-e82d-4214-89c7-c6916914eca5" />
+
 
 ### Explicación de los resultados
 
