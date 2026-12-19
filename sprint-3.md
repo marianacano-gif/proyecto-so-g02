@@ -127,12 +127,7 @@ La carpeta contiene las siguientes capturas de las pruebas realizadas:
 12. Eliminación de la imagen local con `docker rmi`.
 13. Descarga de la imagen con `docker pull`.
 14. Construcción de la imagen con `docker build`.
-15. Inicio de Minikube y verificación con kubectl get nodes.
-16. Creación del despliegue con 2 réplicas.
-17. Verificación de pods con kubectl get pods.
-18. Ejecución de comandos dentro de los pods con kubectl exec.
-19. Escalamiento del despliegue a 3 réplicas y regreso a 2.
-20. Eliminación de un pod y verificación de su recreación automática.
+
 
 
 
